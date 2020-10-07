@@ -6,7 +6,7 @@ ZUSAMMEN  - together
 
  An app for non-professional teachers. Once you sign up, you have the option to be a teacher as well as a student at the same time. You don't have to be an expert teacher at all. All you need is to write a bio of why you could be qualified. Teaching is all done one-on-one in zoom sessions. The platform helps in booking the sessions. As a teacher, once you collect a certain amount of points, you can start charging a fee for your sessions. You can teach whatever skill you think you are good at, from gym session training, to violin or coding an app.
 
-# DATABASE:
+# DATABASE
 user object
 teacher object
 
@@ -51,8 +51,8 @@ teacher object
 # DATABASE MODEL
 
 
-
-
+![](https://prnt.sc/uuwbwh)
+![](https://prnt.sc/uuwc37)
 
 
 
